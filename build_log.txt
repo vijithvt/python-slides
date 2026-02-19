@@ -1,0 +1,29 @@
+
+> python-course@0.0.0 build
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 2124 modules transformed.
+Γ£ù Build failed in 5.18s
+error during build:
+src/App.jsx (6:41): "Input" is not exported by "node_modules/lucide-react/dist/esm/lucide-react.js", imported by "src/App.jsx".
+file: C:/Users/vijith.v/Documents/MyApp/Python-Course/src/App.jsx:6:41
+
+4: import Episode3 from './Episode3';
+5: import Episode4 from './Episode4';
+6: import { Terminal, Code, Home, Database, Input } from 'lucide-react';
+                                            ^
+7: 
+8: function App() {
+
+    at getRollupError (file:///C:/Users/vijith.v/Documents/MyApp/Python-Course/node_modules/rollup/dist/es/shared/parseAst.js:402:41)
+    at error (file:///C:/Users/vijith.v/Documents/MyApp/Python-Course/node_modules/rollup/dist/es/shared/parseAst.js:398:42)
+    at Module.error (file:///C:/Users/vijith.v/Documents/MyApp/Python-Course/node_modules/rollup/dist/es/shared/node-entry.js:17040:16)
+    at Module.traceVariable (file:///C:/Users/vijith.v/Documents/MyApp/Python-Course/node_modules/rollup/dist/es/shared/node-entry.js:17452:29)
+    at ModuleScope.findVariable (file:///C:/Users/vijith.v/Documents/MyApp/Python-Course/node_modules/rollup/dist/es/shared/node-entry.js:15070:39)
+    at FunctionScope.findVariable (file:///C:/Users/vijith.v/Documents/MyApp/Python-Course/node_modules/rollup/dist/es/shared/node-entry.js:5673:38)
+    at FunctionBodyScope.findVariable (file:///C:/Users/vijith.v/Documents/MyApp/Python-Course/node_modules/rollup/dist/es/shared/node-entry.js:5673:38)
+    at Identifier.bind (file:///C:/Users/vijith.v/Documents/MyApp/Python-Course/node_modules/rollup/dist/es/shared/node-entry.js:5447:40)
+    at CallExpression.bind (file:///C:/Users/vijith.v/Documents/MyApp/Python-Course/node_modules/rollup/dist/es/shared/node-entry.js:2825:28)
+    at CallExpression.bind (file:///C:/Users/vijith.v/Documents/MyApp/Python-Course/node_modules/rollup/dist/es/shared/node-entry.js:12179:15)

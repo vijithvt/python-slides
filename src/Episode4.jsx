@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronLeft, ChevronRight, Input, MessageSquare, RefreshCcw, Type, Zap, CheckCircle2, AlertCircle, Terminal } from 'lucide-react';
+import { ChevronLeft, ChevronRight, MessageSquare, RefreshCcw, Type, Zap, CheckCircle2, AlertCircle, Terminal } from 'lucide-react';
 
 // --- Episode 4 Slides Components ---
 
