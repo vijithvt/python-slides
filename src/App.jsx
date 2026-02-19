@@ -2,7 +2,8 @@ import React, { useState } from 'react';
 import Episode1 from './Episode1';
 import Episode2 from './Episode2';
 import Episode3 from './Episode3';
-import { Terminal, Code, Home, Database } from 'lucide-react';
+import Episode4 from './Episode4';
+import { Terminal, Code, Home, Database, Input } from 'lucide-react';
 
 function App() {
   const [currentEpisode, setCurrentEpisode] = useState(1);
@@ -12,6 +13,7 @@ function App() {
     { id: 1, title: 'Introduction', component: <Episode1 />, icon: <Code /> },
     { id: 2, title: 'Variables', component: <Episode2 />, icon: <Terminal /> },
     { id: 3, title: 'Data Types', component: <Episode3 />, icon: <Database /> },
+    { id: 4, title: 'User Input', component: <Episode4 />, icon: <Input /> },
   ];
 
   const activeEpisode = episodes.find(e => e.id === currentEpisode);
