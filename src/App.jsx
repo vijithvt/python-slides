@@ -89,9 +89,9 @@ function App() {
         )}
       </div>
 
-      {/* 3. BOTTOM FOOTER (Minimal Copyright) */}
-      <footer className="absolute bottom-10 right-10 z-[110]">
-        <p className="text-[#94a3b8] opacity-60 text-[12px] font-medium tracking-wide">
+      {/* 3. CENTER-BOTTOM FOOTER */}
+      <footer className="absolute bottom-10 left-1/2 -translate-x-1/2 z-[110] pointer-events-none">
+        <p className="text-[#94a3b8] opacity-60 text-[12px] font-medium tracking-wide whitespace-nowrap">
           © 2026 Vijith V T
         </p>
       </footer>
