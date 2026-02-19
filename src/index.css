@@ -40,3 +40,11 @@
 .glass-card {
   @apply bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8;
 }
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(55, 118, 171, 0.5), 0 0 20px rgba(55, 118, 171, 0.3);
+}
+
+.text-glow-yellow {
+  text-shadow: 0 0 10px rgba(255, 212, 59, 0.5), 0 0 20px rgba(255, 212, 59, 0.3);
+}
