@@ -320,7 +320,7 @@ const Slide7 = () => {
 
 // --- App Container ---
 
-function App() {
+function Episode2() {
     const [currentSlide, setCurrentSlide] = useState(0);
     const totalSlides = 7;
 
@@ -347,20 +347,7 @@ function App() {
     ];
 
     return (
-        <div className="min-h-screen flex flex-col bg-dark-navy font-sans select-none overflow-hidden">
-            <div className="fixed inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(55,118,171,0.05),transparent)] pointer-events-none" />
-
-            {/* Header */}
-            <header className="absolute top-10 left-10 z-50 flex items-center space-x-4">
-                <div className="bg-python-blue p-2 rounded-lg">
-                    <Terminal className="text-white w-6 h-6" />
-                </div>
-                <div>
-                    <h1 className="text-lg font-bold text-white leading-none">പൈത്തൺ പ്രോഗ്രാമിംഗ്</h1>
-                    <p className="text-xs text-python-yellow font-mono uppercase tracking-tighter">Episode 02 • Variables</p>
-                </div>
-            </header>
-
+        <div className="h-full w-full flex flex-col">
             {/* Slide Content */}
             <main className="flex-1 flex items-center justify-center relative">
                 <div className="slide-container bg-dark-navy/30">
@@ -405,4 +392,4 @@ function App() {
     );
 }
 
-export default App;
+export default Episode2;
