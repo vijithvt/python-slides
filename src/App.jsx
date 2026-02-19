@@ -3,7 +3,8 @@ import Episode1 from './Episode1';
 import Episode2 from './Episode2';
 import Episode3 from './Episode3';
 import Episode4 from './Episode4';
-import { Terminal, Code, Home, Database, MousePointer2 } from 'lucide-react';
+import Episode5 from './Episode5';
+import { Terminal, Code, Home, Database, MousePointer2, GitMerge } from 'lucide-react';
 
 function App() {
   const [currentEpisode, setCurrentEpisode] = useState(1);
@@ -14,6 +15,7 @@ function App() {
     { id: 2, title: 'Variables', component: <Episode2 />, icon: <Terminal /> },
     { id: 3, title: 'Data Types', component: <Episode3 />, icon: <Database /> },
     { id: 4, title: 'User Input', component: <Episode4 />, icon: <MousePointer2 /> },
+    { id: 5, title: 'Conditionals', component: <Episode5 />, icon: <GitMerge /> },
   ];
 
   const activeEpisode = episodes.find(e => e.id === currentEpisode);
