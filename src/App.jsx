@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
-import { Terminal, Code, Home } from 'lucide-react';
 import Episode1 from './Episode1';
 import Episode2 from './Episode2';
+import Episode3 from './Episode3';
+import { Terminal, Code, Home, Database } from 'lucide-react';
 
 function App() {
   const [currentEpisode, setCurrentEpisode] = useState(1);
@@ -10,6 +11,7 @@ function App() {
   const episodes = [
     { id: 1, title: 'Introduction', component: <Episode1 />, icon: <Code /> },
     { id: 2, title: 'Variables', component: <Episode2 />, icon: <Terminal /> },
+    { id: 3, title: 'Data Types', component: <Episode3 />, icon: <Database /> },
   ];
 
   const activeEpisode = episodes.find(e => e.id === currentEpisode);
@@ -46,8 +48,8 @@ function App() {
                     setShowMenu(false);
                   }}
                   className={`w-full flex items-center space-x-4 p-3 rounded-xl transition-all ${currentEpisode === ep.id
-                      ? 'bg-python-blue text-white shadow-lg'
-                      : 'hover:bg-white/5 text-gray-400'
+                    ? 'bg-python-blue text-white shadow-lg'
+                    : 'hover:bg-white/5 text-gray-400'
                     }`}
                 >
                   <div className={currentEpisode === ep.id ? 'text-white' : 'text-python-blue'}>
